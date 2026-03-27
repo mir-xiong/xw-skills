@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "xw-skills",
+  "description": "Marketplace for xw-skills. Installs the xw-skills plugin, which currently includes the diagram-generator skill and can grow with more reusable Claude Code skills over time.",
+  "owner": {
+    "name": "mirxiong"
+  },
+  "plugins": [
+    {
+      "name": "xw-skills",
+      "source": "./",
+      "description": "A reusable Claude Code plugin containing multiple skills, starting with diagram-generator for flowcharts, sequence diagrams, class diagrams, state diagrams, ER diagrams, and chart generation.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

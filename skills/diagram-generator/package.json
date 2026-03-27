@@ -1,0 +1,10 @@
+{
+  "name": "diagram-generator-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Diagram generation skill using beautiful-mermaid",
+  "private": true,
+  "dependencies": {
+    "beautiful-mermaid": "^1.1.3"
+  }
+}

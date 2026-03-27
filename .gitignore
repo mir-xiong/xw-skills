@@ -1,0 +1,19 @@
+# Node dependencies
+node_modules/
+
+# Local temp files
+.DS_Store
+*.log
+*.tmp
+
+# Skill testing artifacts
+*/test.mmd
+*/test.svg
+*/tmp-*.mmd
+
+# Generated outputs
+*.png
+*.svg
+
+# Optional local env
+.env

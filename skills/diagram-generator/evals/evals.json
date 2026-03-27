@@ -1,0 +1,23 @@
+{
+  "skill_name": "diagram-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我需要为一个用户登录流程创建流程图。流程是这样的：用户打开登录页面，输入用户名和密码，点击登录按钮。系统首先验证输入是否为空，如果为空就显示错误提示。如果不为空，就发送到后端验证。后端检查用户名是否存在，如果不存在返回用户不存在错误。如果存在，再验证密码是否正确，密码错误就返回密码错误提示。如果都正确，就生成 token 并返回，前端跳转到首页。请用 ASCII 格式生成这个流程图。",
+      "expected_output": "A flowchart in ASCII format showing the login process with decision points for validation, user existence check, and password verification",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我画一个微服务架构的时序图。场景是用户下单：1) 用户通过 API Gateway 发送下单请求，2) Gateway 转发给 Order Service，3) Order Service 调用 Inventory Service 检查库存，4) 如果库存充足，Order Service 调用 Payment Service 处理支付，5) 支付成功后，Order Service 更新订单状态并通知 Notification Service 发送确认邮件，6) 最后返回订单创建成功的响应给用户。默认用 ASCII 格式输出。",
+      "expected_output": "A sequence diagram in ASCII format showing interactions between User, API Gateway, Order Service, Inventory Service, Payment Service, and Notification Service",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我在设计一个电商系统的数据库，需要一个 ER 图。主要有这些表：用户表（user_id, username, email, phone），订单表（order_id, user_id, order_date, total_amount, status），商品表（product_id, name, price, stock, category_id），订单明细表（order_id, product_id, quantity, price），分类表（category_id, name）。关系是：一个用户可以有多个订单，一个订单包含多个订单明细，一个商品可以在多个订单明细中，一个分类包含多个商品。请生成 Mermaid 代码格式的 ER 图。",
+      "expected_output": "An ER diagram in Mermaid code format showing the e-commerce database schema with proper relationships and attributes",
+      "files": []
+    }
+  ]
+}

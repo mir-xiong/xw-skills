@@ -1,0 +1,20 @@
+{
+  "name": "xw-skills",
+  "version": "0.1.0",
+  "description": "A Claude Code plugin repository containing reusable skills, starting with diagram-generator for Mermaid, ASCII, and SVG diagram generation.",
+  "author": {
+    "name": "mirxiong"
+  },
+  "repository": "git@github.com:mir-xiong/xw-skills.git",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "marketplace",
+    "skills",
+    "diagram",
+    "mermaid",
+    "ascii",
+    "svg"
+  ]
+}
